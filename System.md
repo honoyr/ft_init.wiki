@@ -91,7 +91,7 @@ _Explanation_
 `fdisk -l`
 
 _Explanation_
-{[WIKI]https://www.binarytides.com/linux-command-check-disk-partitions/}
+[WIKI](https://www.binarytides.com/linux-command-check-disk-partitions/)
 
 `man fdisk`:
 
