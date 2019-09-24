@@ -265,6 +265,7 @@ _Explanation_
 
 `sudo service ssh stop`
 
+
 [WIKI](https://www.cyberciti.biz/faq/howto-start-stop-ssh-server/)
 
 ### 19. List all services which are started at boot time and name this kind of services
@@ -282,9 +283,8 @@ _Explanation_
 
 `awk -F':' '{ print }' /etc/passwd`
 
-[WIKI](https://www.cyberciti.biz/faq/linux-list-users-command/)
-
 _Explanation_
+[WIKI](https://www.cyberciti.biz/faq/linux-list-users-command/)
 
 
 ### 21 List all real users on the VM
@@ -295,6 +295,9 @@ _Explanation_
 
 `cat /etc/passwd | grep '/home' | cut -d: -f1`
 
+_Explanation_
+
+
 ### 22 Find the command that add a new local user
 
 [WIKI](https://linuxize.com/post/how-to-create-a-sudo-user-on-debian/)
@@ -303,6 +306,18 @@ _Explanation_
 
 `adduser`
 
+_Explanation_
+
 ### 23 Explain how connect yourself as new user. (With graphic session and ssh session)
 
 ### 24 Find the command that list all packages
+
+**Answer**
+
+`dpkg -l`
+OR
+`apt list --installed`
+
+_Explanation_
+
+[WIKI](https://www.rosehosting.com/blog/list-all-installed-packages-with-apt-on-ubuntu/)
