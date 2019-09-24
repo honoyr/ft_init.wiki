@@ -12,6 +12,9 @@
 
 _Explanation_
 
+[wiki](https://askubuntu.com/questions/588210/how-to-change-my-device-name)
+[wiki](https://www.cyberciti.biz/faq/ubuntu-change-hostname-command/)
+
 `man hostname`:
 
 > Hostname is used to display the system's DNS name, and to display or set its hostname or NIS domain name.
@@ -46,11 +49,19 @@ Install SSH server:
 
 `apt-get install openssh-server`
 
+_Explanation_
+
+[WIKI](https://www.cyberciti.biz/faq/howto-start-stop-ssh-server/)
+
 ### 06. Name the command that reboots the SSH service.
 
 **Answer**
 
 `service ssh restart`
+
+_Explanation_
+
+[WIKI](https://www.cyberciti.biz/faq/howto-start-stop-ssh-server/)
 
 ### 07. Figure out the PID of the SSHD service.
 
@@ -68,6 +79,9 @@ OR
 
 `~/.ssh/authorized_keys`
 
+OR
+`cat ~/.ssh/known_hosts`
+
 _Explanation_
 
 The file contains public keys for public key authentication.
@@ -77,6 +91,10 @@ The file contains public keys for public key authentication.
 **Answer**
 
 `who`
+
+OR 
+
+`w -h`
 
 _Explanation_
 
@@ -93,6 +111,7 @@ _Explanation_
 _Explanation_
 [WIKI](https://www.binarytides.com/linux-command-check-disk-partitions/)
 
+
 `man fdisk`:
 
 > `-l`, `--list` — List the partition tables for the specified devices and then exit. If no devices are given, those mentioned in /proc/partitions (if that exists) are used.
@@ -106,6 +125,7 @@ _Explanation_
 _Explanation_
 
 [wiki](https://www.tecmint.com/how-to-check-disk-space-in-linux/)
+
 
 `man df`:
 
@@ -146,6 +166,8 @@ _Explanation_
 **Answer**
 
 `ps aux`
+
+[wiki](https://www.cyberciti.biz/faq/show-all-running-processes-in-linux/)
 
 ### 14. Run the ‘tail -f /var/log/syslog‘ command in background.
 
@@ -239,7 +261,11 @@ _Explanation_
 
 ### 18. Find the command that kills ssh service
 
+**Answer**
 
+`sudo service ssh stop`
+
+[WIKI](https://www.cyberciti.biz/faq/howto-start-stop-ssh-server/)
 
 ### 19. List all services which are started at boot time and name this kind of services
 
@@ -254,7 +280,7 @@ _Explanation_
 
 **Answer**
 
-``
+`awk -F':' '{ print }' /etc/passwd`
 
 [WIKI](https://www.cyberciti.biz/faq/linux-list-users-command/)
 
