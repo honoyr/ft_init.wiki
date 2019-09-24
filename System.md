@@ -265,6 +265,7 @@ _Explanation_
 
 `sudo service ssh stop`
 
+_Explanation_
 
 [WIKI](https://www.cyberciti.biz/faq/howto-start-stop-ssh-server/)
 
