@@ -1,6 +1,5 @@
 [NETWORK](https://github.com/honoyr/ft_init/wiki/Network)
 
+[SCRIPTING](https://github.com/honoyr/ft_init/wiki/Scripting)
 
-[Scripting](https://github.com/honoyr/ft_init/wiki/Scripting)
-
-[System](https://github.com/honoyr/ft_init/wiki/System)
+[SYSTEM](https://github.com/honoyr/ft_init/wiki/System)
